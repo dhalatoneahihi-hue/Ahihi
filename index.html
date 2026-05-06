@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Tỏ tình 💖</title>
+  <style>
+    body {
+      text-align: center;
+      font-family: Arial;
+      background: linear-gradient(pink, lightblue);
+      margin-top: 100px;
+    }
+    button {
+      padding: 12px 25px;
+      font-size: 18px;
+      margin: 10px;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+    }
+    #no {
+      position: absolute;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Em có đồng ý làm người yêu anh không? 💕</h1>
+  <button onclick="yes()">Đồng ý</button>
+  <button id="no" onmouseover="run()">Không</button>
+
+  <script>
+    function yes() {
+      alert("Anh biết mà 😍 Yêu em nhiều!");
+    }
+
+    function run() {
+      let x = Math.random() * window.innerWidth;
+      let y = Math.random() * window.innerHeight;
+      document.getElementById("no").style.left = x + "px";
+      document.getElementById("no").style.top = y + "px";
+    }
+  </script>
+
+</body>
+</html>
